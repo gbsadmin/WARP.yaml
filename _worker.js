@@ -1629,13 +1629,16 @@ proxy-groups:
     proxies: __LANDING_PROXIES__
   - name: "🛑 广告拦截"
     type: select
-    proxies: REJECT
+    proxies:
+    -REJECT
   - name: "🎯 全球直连"
     type: select
-    proxies: DIRECT
+    proxies:
+    -DIRECT
   - name: "🐟 漏网之鱼"
     type: select
-    proxies: DIRECT 
+    proxies:
+    -DIRECT
     
 # ---------------------------------------------------------------------------
 # 8. rule-providers（规则集在线拉取 + 本地缓存，无需内置大文件）
